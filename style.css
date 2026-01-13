@@ -1,0 +1,258 @@
+/* ====== GENERAL ====== */
+body {
+    margin: 0;
+    font-family: Arial, sans-serif;
+}
+
+/* ====== HEADER ====== */
+header {
+    position: fixed;
+    top: 0;
+    width: 100%;
+    padding: 15px 30px;
+    z-index: 10;
+    backdrop-filter: blur(6px);
+    background: rgba(0, 0, 0, 0.4);
+}
+
+.navbar {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    max-width: 1200px;
+    margin: auto;
+}
+
+.logo {
+    color: #b16b0f;
+    font-size: 28px;
+}
+
+.menu {
+    display: flex;
+    list-style: none;
+    gap: 20px;
+}
+
+.menu a {
+    color: white;
+    padding: 10px 18px;
+    border-radius: 15px;
+    text-decoration: none;
+    transition: 0.3s ease;
+}
+
+.menu a:hover {
+    background: #f3961c;
+    color: #3b141c;
+}
+
+/* ====== HERO ====== */
+.hero {
+    min-height: 100vh;
+    background: url("house.jpg") center/cover no-repeat fixed;
+    display: flex;
+    align-items: center;
+    padding-left: 90px;
+}
+
+.hero-text {
+    background: rgba(0, 0, 0, 0.55);
+    padding: 45px 35px;
+    border-radius: 10px;
+    max-width: 380px;
+    margin-top: 80px;
+}
+
+.title {
+    font-family: 'Playfair Display', serif;
+    font-style: italic;
+    font-size: 58px;
+    line-height: 1.2;
+    color: #f3961c;
+    text-shadow: 2px 4px 10px rgba(0, 0, 0, 0.7);
+    margin: 0;
+}
+
+.light {
+    font-weight: 400;
+    opacity: 0.85;
+}
+
+.subtitle {
+    margin-top: 18px;
+    font-size: 19px;
+    line-height: 1.5;
+    color: #f1f1f1;
+}
+
+/* ====== SECTIONS ====== */
+.section {
+    padding: 80px 40px;
+    max-width: 900px;
+    margin: auto;
+}
+
+.section h2 {
+    color: #b16b0f;
+    font-size: 36px;
+    margin-bottom: 20px;
+}
+
+.section p {
+    font-size: 18px;
+    line-height: 1.6;
+    color: #333;
+    margin-bottom: 20px;
+}
+
+.section ul {
+    list-style: disc;
+    margin-left: 20px;
+}
+
+.section ul li {
+    margin-bottom: 12px;
+    font-size: 17px;
+}
+
+.section a.cta {
+    display: inline-block;
+    padding: 12px 25px;
+    background: #f3961c;
+    color: #3b141c;
+    text-decoration: none;
+    border-radius: 8px;
+    font-weight: bold;
+    transition: 0.3s ease;
+}
+
+.section a.cta:hover {
+    background: #d87f13;
+}
+
+/* ====== ABOUT SECTION ====== */
+.about-section {
+    display: flex;
+    justify-content: center;
+    align-items: stretch;
+    min-height: 80vh;
+    padding: 80px 40px;
+    background: #fff;
+}
+
+.about-container {
+    display: flex;
+    max-width: 1200px;
+    width: 100%;
+    gap: 40px;
+    flex-wrap: wrap;
+}
+
+.about-image {
+    flex: 1;
+    background: url("trust.jpg") center/cover no-repeat;
+    border-radius: 10px;
+    min-height: 400px;
+}
+
+.about-text {
+    flex: 1;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+}
+
+.about-text h2 {
+    font-size: 36px;
+    color: #3f2f1a;
+    margin-bottom: 20px;
+}
+
+.about-text p {
+    font-size: 18px;
+    line-height: 1.6;
+    color: #333;
+}
+
+/* RESPONSIVE ABOUT */
+@media (max-width: 900px) {
+    .about-container {
+        flex-direction: column;
+    }
+
+    .about-image {
+        min-height: 300px;
+        margin-bottom: 20px;
+    }
+}
+
+/* ====== FEATURES ====== */
+.features {
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    gap: 40px;
+    margin-top: 40px;
+}
+
+.feature h3 {
+    font-size: 22px;
+    font-weight: 600;
+    line-height: 1.2;
+    color: #b16b0f;
+    margin-bottom: 12px;
+}
+
+.feature p {
+    font-size: 16px;
+    line-height: 1.6;
+    color: #444;
+    margin: 0;
+}
+
+/* RESPONSIVE FEATURES */
+@media (max-width: 900px) {
+    .features {
+        grid-template-columns: repeat(2, 1fr);
+    }
+}
+
+@media (max-width: 500px) {
+    .features {
+        grid-template-columns: 1fr;
+    }
+}
+
+#why {
+    color: #3f2f1a;
+}
+
+/* ====== HOUSES CTA ====== */
+.houses-cta {
+    padding: 80px 40px;
+    background: #f9f6f2;
+    text-align: center;
+}
+
+.cta-text {
+    font-size: 20px;
+    color: #333;
+    margin-bottom: 30px;
+}
+
+.houses-btn {
+    display: inline-block;
+    padding: 18px 50px;
+    border: 2px solid #b16b0f;
+    color: #b16b0f;
+    text-decoration: none;
+    font-size: 18px;
+    font-weight: 600;
+    border-radius: 6px;
+    transition: 0.3s ease;
+}
+
+.houses-btn:hover {
+    background: #b16b0f;
+    color: white;
+}
